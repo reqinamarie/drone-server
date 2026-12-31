@@ -62,3 +62,10 @@ A scheduled job running every minute handles state transitions of all non-IDLE d
 ### Postman Collection
 
 See `src/main/resources/Drone Server.postman_collection.json` for sample API requests.
+
+### Unit Test Results
+
+![Unit Test results](ut-results.png)
+
+See `build/reports/tests/test/index.html` for the full Gradle test report. 
+
