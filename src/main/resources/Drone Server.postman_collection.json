@@ -1,0 +1,106 @@
+{
+  "info": {
+    "_postman_id": "9f86054c-7d1d-4a4f-9862-fb0fd6529bce",
+    "name": "Drone Server",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61110200",
+    "_collection_link": "https://go.postman.co/collection/61110200-9f86054c-7d1d-4a4f-9862-fb0fd6529bce?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "List available drones",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "View drone details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register drone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"serialNumber\": \"DRONE011\",\n    \"model\": \"LIGHTWEIGHT\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/v1/drones",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "drones"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "View drone's current load",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add load to drone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"NAME\",\n    \"code\": \"CODE\",\n    \"weight\": 100,\n    \"image\": \"http://example.com/image.png\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/v1/drones/DRONE001/load",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "drones",
+            "DRONE001",
+            "load"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    }
+  ]
+}
