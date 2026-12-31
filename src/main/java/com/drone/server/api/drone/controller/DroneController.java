@@ -1,11 +1,10 @@
 package com.drone.server.api.drone.controller;
 
+import com.drone.server.api.drone.dto.form.DroneCreateForm;
 import com.drone.server.api.drone.dto.form.LoadForm;
 import com.drone.server.api.drone.dto.response.DroneResponse;
-import com.drone.server.api.drone.dto.form.DroneCreateForm;
 import com.drone.server.api.drone.dto.response.LoadResponse;
 import com.drone.server.api.drone.service.DroneService;
-import com.drone.server.common.consts.DroneState;
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import org.springframework.web.bind.annotation.*;

@@ -1,15 +1,11 @@
 package com.drone.server.api.drone.dto.form;
 
-import com.drone.server.api.drone.entity.Drone;
-import com.drone.server.api.drone.entity.DroneModel;
 import com.drone.server.api.medication.entity.Medication;
-import com.drone.server.common.consts.DroneState;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
 import lombok.Data;
-import org.hibernate.validator.constraints.Length;
 
 @Data
 public class LoadForm {

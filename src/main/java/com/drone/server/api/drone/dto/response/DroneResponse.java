@@ -3,7 +3,9 @@ package com.drone.server.api.drone.dto.response;
 import com.drone.server.api.drone.entity.Drone;
 import com.drone.server.api.drone.entity.DroneModel;
 import com.drone.server.common.consts.DroneState;
-import lombok.*;
+import lombok.AccessLevel;
+import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.experimental.FieldDefaults;
 
 @Data
