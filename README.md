@@ -39,7 +39,7 @@ gradlew.bat bootRun
 The application initializes the database schema and populates it with dummy records on startup. Refer to `src/main/resources/db/schema.sql` and `src/main/resources/db/data.sql` for complete details.
 
 1. `drone` (10 dummy data)
-    - UNIQUE constraint on serial_number
+    - UNIQUE constraint on `serial_number`
 2. `medication` (5 dummy data)
     - `drone_id` references the drone currently carrying the medication. Upon successful delivery, `drone_id` of affected medication records is set to NULL.
 3. `drone_model` (model, weight capacity in grams)
