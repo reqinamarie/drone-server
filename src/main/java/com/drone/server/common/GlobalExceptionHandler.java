@@ -9,6 +9,7 @@ import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 import java.util.List;
 import java.util.stream.Collectors;
@@ -34,6 +35,12 @@ public class GlobalExceptionHandler {
 
         return ResponseEntity.status(ex.getStatusCode())
                 .body(new ErrorResponse(ErrorCode.VALIDATION_FAILED.name(), violations));
+    }
+
+    @ExceptionHandler(NoResourceFoundException.class)
+    public ResponseEntity<ErrorResponse> handleNoResourceFoundException(NoResourceFoundException ex) {
+        return ResponseEntity.status(ex.getStatusCode())
+                .body(new ErrorResponse(HttpStatus.NOT_FOUND.name(), "API endpoint does not exist."));
     }
 
     @ExceptionHandler(Exception.class)
