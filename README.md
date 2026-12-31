@@ -30,6 +30,8 @@ gradlew.bat bootRun
 ./gradlew bootRun
 ```
 
+---
+
 ## Implementation Details
 
 ### Database
@@ -52,6 +54,8 @@ A scheduled job running every minute handles state transitions of all non-IDLE d
 
 #### State Transition Flow
 `LOADING` → `LOADED` → `DELIVERING` → `DELIVERED` → `RETURNING` → `IDLE`
+
+---
 
 ## Misc
 
